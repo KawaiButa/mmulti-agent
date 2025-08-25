@@ -1,0 +1,15 @@
+# Core dependencies with minimal versions
+torch    --index-url https://download.pytorch.org/whl/cpu  # CPU-only version
+transformers==4.30.0 # Install without full dependencies
+pydantic==2.0.0
+docker==6.1.0
+loguru==0.7.0
+asyncio==3.4.3
+
+# Optional: Install only needed transformers dependencies
+tokenizers==0.13.3
+regex==2023.6.3
+requests==2.31.0
+tqdm==4.65.0
+numpy==1.24.3
+packaging==23.1
